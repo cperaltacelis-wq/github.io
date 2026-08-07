@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Cristián Peralta Celis — Portafolio</title>
+<meta name="description" content="Portafolio de trabajo 2005–2026. Edición, documental, comunicación e investigación en el sur de Chile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0F2129;
+  --deep:#1B3A45;
+  --water:#356B78;
+  --mist:#DCE5E5;
+  --paper:#F6F5F1;
+  --merken:#9E3B1F;
+  --rule:rgba(15,33,41,.14);
+  --maxw:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:'Archivo',system-ui,sans-serif;font-size:17px;line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;background:var(--ink);color:var(--mist);
+  padding:100px 0 76px;overflow:hidden;
+}
+.rain{position:absolute;inset:0;opacity:.5;pointer-events:none}
+.rain span{
+  position:absolute;top:-25%;width:1px;height:38%;
+  background:linear-gradient(180deg,transparent,rgba(220,229,229,.34),transparent);
+  animation:fall linear infinite;
+}
+@keyframes fall{from{transform:translateY(-40%)}to{transform:translateY(320%)}}
+@media (prefers-reduced-motion:reduce){.rain span{animation:none;opacity:.22}}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.22em;
+  text-transform:uppercase;color:rgba(220,229,229,.62);margin:0 0 26px;
+}
+h1{
+  font-family:'Fraunces',Georgia,serif;font-weight:300;
+  font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.02em;
+  margin:0 0 30px;color:#fff;
+}
+h1 em{font-style:italic;font-weight:400;color:#9CC0C4}
+.lede{
+  font-size:clamp(1.05rem,2vw,1.28rem);line-height:1.58;max-width:44ch;
+  color:rgba(220,229,229,.9);margin:0 0 38px;font-weight:300;
+}
+.meta{
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.06em;
+  color:rgba(220,229,229,.58);border-top:1px solid rgba(220,229,229,.18);
+  padding-top:20px;max-width:44ch;
+}
+
+/* ---------- NAV ---------- */
+nav{
+  position:sticky;top:0;z-index:20;background:rgba(246,245,241,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);
+}
+nav .wrap{display:flex;gap:26px;overflow-x:auto;padding-top:15px;padding-bottom:15px;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{
+  font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--deep);text-decoration:none;
+  white-space:nowrap;padding-bottom:3px;border-bottom:1.5px solid transparent;
+}
+nav a:hover,nav a:focus-visible{border-color:var(--merken);color:var(--merken)}
+
+/* ---------- INTRO ---------- */
+.intro{padding:78px 0 20px}
+.intro p{max-width:62ch;font-size:1.09rem;margin:0 0 1.15em}
+.intro p:first-child{
+  font-family:'Fraunces',Georgia,serif;font-size:clamp(1.35rem,2.7vw,1.72rem);
+  line-height:1.42;font-weight:300;color:var(--deep);
+}
+
+/* ---------- SECTIONS ---------- */
+section{padding:64px 0;border-top:1px solid var(--rule)}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:44px;flex-wrap:wrap}
+.sec-key{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--merken);
+  letter-spacing:.18em;padding-top:6px;
+}
+h2{
+  font-family:'Fraunces',Georgia,serif;font-weight:400;
+  font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.015em;margin:0;color:var(--deep);
+}
+.sec-note{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;color:rgba(15,33,41,.5);
+  letter-spacing:.05em;margin-left:auto;
+}
+
+/* ---------- WORK ENTRIES ---------- */
+.work{
+  display:grid;grid-template-columns:84px 1fr;gap:0 26px;
+  padding:26px 0;border-top:1px solid var(--rule);
+}
+.work:first-of-type{border-top:none}
+.yr{
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--water);
+  letter-spacing:.04em;padding-top:6px;
+}
+h3{
+  font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.32rem;
+  line-height:1.28;margin:0 0 7px;color:var(--ink);
+}
+.role{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--merken);
+  letter-spacing:.05em;margin:0 0 4px;
+}
+.credit{font-size:14.5px;color:rgba(15,33,41,.66);margin:0 0 10px}
+.desc{font-size:16px;max-width:64ch;margin:0 0 12px}
+.result{
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--deep);
+  border-left:2px solid var(--merken);padding-left:12px;margin:12px 0 0;line-height:1.7;
+}
+a.watch{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;
+  color:var(--water);text-decoration:none;border-bottom:1px solid rgba(53,107,120,.4);
+}
+a.watch:hover,a.watch:focus-visible{color:var(--merken);border-color:var(--merken)}
+.vid{
+  position:relative;padding-bottom:56.25%;height:0;margin:16px 0 0;
+  max-width:620px;background:var(--deep);
+}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ---------- FEATURE PANEL ---------- */
+.panel{
+  background:var(--deep);color:var(--mist);padding:38px 34px;margin:38px 0 0;
+}
+.panel h3{color:#fff;font-size:1.5rem;margin-bottom:10px}
+.panel .role{color:#9CC0C4}
+.panel p{max-width:62ch;font-size:16px;color:rgba(220,229,229,.88)}
+.panel p:last-child{margin-bottom:0}
+
+/* ---------- LISTS ---------- */
+.plain{list-style:none;padding:0;margin:0}
+.plain li{
+  padding:13px 0;border-top:1px solid var(--rule);font-size:15.5px;max-width:78ch;
+}
+.plain li:first-child{border-top:none}
+.plain .t{font-family:'Fraunces',Georgia,serif;font-size:1.05rem;color:var(--ink)}
+.plain .s{display:block;font-size:14px;color:rgba(15,33,41,.62);margin-top:2px}
+.cols{display:grid;grid-template-columns:84px 1fr;gap:0 26px}
+.sub{
+  font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--water);margin:34px 0 14px;
+}
+.sub:first-of-type{margin-top:0}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--ink);color:var(--mist);padding:66px 0 54px;margin-top:20px}
+footer h2{color:#fff;margin-bottom:22px}
+footer a{color:#9CC0C4;text-decoration:none;border-bottom:1px solid rgba(156,192,196,.35)}
+footer a:hover,footer a:focus-visible{color:#fff;border-color:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;margin-top:8px}
+.fgrid p{margin:0;font-size:15.5px;line-height:1.85;color:rgba(220,229,229,.85)}
+
+:focus-visible{outline:2px solid var(--merken);outline-offset:3px}
+
+@media (max-width:680px){
+  .work,.cols{grid-template-columns:1fr;gap:0}
+  .yr{padding-top:0;margin-bottom:8px}
+  .hero{padding:70px 0 54px}
+  .sec-note{margin-left:0;width:100%}
+  .panel{padding:28px 22px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="rain" id="rain" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Portafolio de trabajo · 2005–2026</p>
+    <h1>Luis Cristián<br>Peralta Celis</h1>
+    <p class="lede">Veinte años registrando la memoria de comunidades que rara vez aparecen en el registro oficial. En libro, en documental, en radio y en música.</p>
+    <p class="meta">Sociólogo · Editor · Productor documental<br>Temuco, La Araucanía, Chile</p>
+  </div>
+</header>
+
+<nav aria-label="Secciones">
+  <div class="wrap">
+    <a href="#presentacion">Presentación</a>
+    <a href="#editorial">Obra editorial</a>
+    <a href="#audiovisual">Audiovisual</a>
+    <a href="#digital">Comunicación digital</a>
+    <a href="#curatorias">Curatorías y difusión</a>
+    <a href="#investigacion">Investigación</a>
+    <a href="#gestion">Gestión pública</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<div class="wrap intro" id="presentacion">
+  <p>Soy sociólogo y trabajo desde hace veinte años en el sur de Chile en algo que podría resumirse en una pregunta: cómo se registra y transmite la memoria de comunidades que rara vez aparecen en el registro oficial.</p>
+  <p>He buscado responderla en distintos soportes. En el libro, dirigiendo durante doce años Ediciones CETSUR, una editorial pequeña dedicada a publicar patrimonio, memoria local y saberes campesinos y mapuche. En el documental, produciendo series para el Consejo Nacional de Televisión y memorias institucionales de programas públicos. En la música, levantando el primer sello discográfico de La Araucanía. Y en la investigación, estudiando el campo editorial del sur y los medios propios de comunidades mapuche.</p>
+  <p>Ese trabajo tiene un método más o menos constante: llegar antes que el proyecto, escuchar qué quiere registrar la comunidad, y recién entonces decidir el formato. Los libros y documentales que aparecen en estas páginas no fueron encargos ejecutados sobre un territorio, sino procesos hechos con quienes los protagonizan.</p>
+  <p>Este portafolio reúne obra editorial, audiovisual, digital y de investigación producida entre 2005 y 2026, con financiamiento público y en colaboración con universidades, municipios, ONG y organismos internacionales.</p>
+</div>
+
+<!-- A -->
+<section id="editorial">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-key">A</span>
+      <h2>Obra editorial</h2>
+      <span class="sec-note">12 títulos · 2013–2024</span>
+    </div>
+
+    <article class="work">
+      <div class="yr">2024</div>
+      <div>
+        <h3>Suralidad Editorial: voces, identidades y territorios</h3>
+        <p class="role">Coeditor</p>
+        <p class="credit">Con Claudio Maldonado Rivera · Ediciones Universidad Católica de Temuco · Fondo Nacional del Libro y la Lectura, 2021</p>
+        <p class="desc">Continuación de la línea de investigación sobre el campo editorial del sur de Chile, iniciada con <em>Libros de la Lluvia</em>.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2018</div>
+      <div>
+        <h3>Libros de la Lluvia: estado actual de las editoriales independientes y universitarias del sur de Chile</h3>
+        <p class="role">Coinvestigador y coautor</p>
+        <p class="credit">Ediciones UCT · Fondo del Libro y la Lectura, línea Investigación, 2017</p>
+        <p class="desc">Primer estado del arte sobre el campo editorial del sur, con participación de dieciséis sellos independientes y universitarios. Lanzado en Temuco y Valdivia, con cobertura del Ministerio de las Culturas.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2017</div>
+      <div>
+        <h3>Memoria Programa Chile Indígena, Araucanía</h3>
+        <p class="role">Coordinador y coinvestigador</p>
+        <p class="credit">CONADI</p>
+        <p class="desc">Libro-memoria institucional elaborado en cuatro meses, que sistematizó el trabajo de 75 mesas territoriales.</p>
+        <p class="result">Tiraje de 2.000 ejemplares · Supervisión del proceso completo hasta imprenta</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2015</div>
+      <div>
+        <h3>Patrimonio culinario y alimentario mapuche: acercamientos y contribuciones para su puesta en valor</h3>
+        <p class="role">Compilador y editor</p>
+        <p class="credit">Ediciones CETSUR · Fondo Nacional del Libro y la Lectura, 2014</p>
+        <p class="desc">Lanzado en el Museo Chileno de Arte Precolombino con la participación del Ministro Presidente del CNCA, Ernesto Ottone. Presentado luego en la Feria Gastronómica ECHINUCO y ante la asociación de chefs Les Toques Blanches.</p>
+        <p class="result">Reseñado por CRESPIAL, centro regional UNESCO para la salvaguardia del patrimonio inmaterial</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2015</div>
+      <div>
+        <h3>Memorias del merken y la alimentación Nagche: un legado ancestral de las cocinas mapuche</h3>
+        <p class="role">Editor</p>
+        <p class="credit">Ediciones CETSUR · FONDART Regional, línea culturas indígenas, 2014</p>
+        <p class="desc">Con prólogo de Piero Sardo, presidente de la Fundación Slow Food para la Biodiversidad.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2015</div>
+      <div>
+        <h3>Historia del barrio Pulmahue, 2000–2015</h3>
+        <p class="role">Coautor y coeditor</p>
+        <p class="credit">Ediciones CETSUR · Programa Quiero mi Barrio, MINVU – Municipalidad de Padre Las Casas</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2014</div>
+      <div>
+        <h3>Tu historia, nuestra historia: barrio Amanecer</h3>
+        <p class="role">Autor</p>
+        <p class="credit">Ediciones CETSUR · Programa Quiero mi Barrio, MINVU – Municipalidad de Temuco</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2014</div>
+      <div>
+        <h3>Tu historia, nuestra historia: barrio Temuco</h3>
+        <p class="role">Editor</p>
+        <p class="credit">Ediciones CETSUR · Programa Quiero mi Barrio, MINVU – Municipalidad de Temuco</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2014</div>
+      <div>
+        <h3>Tu historia, nuestra historia: barrio Ribera del Cautín</h3>
+        <p class="role">Editor</p>
+        <p class="credit">Ediciones CETSUR · Programa Quiero mi Barrio, MINVU – Municipalidad de Temuco</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2013</div>
+      <div>
+        <h3>Curadoras de semillas: el arte de conservar las semillas de los pueblos</h3>
+        <p class="role">Coautor y editor</p>
+        <p class="credit">Con Max Thomet · Ediciones CETSUR · Fondo Nacional del Libro y la Lectura, 2013</p>
+        <p class="desc">Acompañado de una exposición fotográfica itinerante financiada por FONDART Regional, línea Patrimonio Cultural Inmaterial.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2013</div>
+      <div>
+        <h3>Tiempos de fogón: las cocinas campesinas de la cuenca del Itata, Región del Biobío</h3>
+        <p class="role">Editor</p>
+        <p class="credit">Ediciones CETSUR · Fondo Nacional del Libro y la Lectura, 2013</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2013</div>
+      <div>
+        <h3>Entre gredas y adobes: una aproximación a los oficios tradicionales y su valor patrimonial en Coelemu y Quillón</h3>
+        <p class="role">Editor</p>
+        <p class="credit">Ediciones CETSUR · Fondo Nacional del Libro y la Lectura, 2013</p>
+      </div>
+    </article>
+
+    <div class="panel">
+      <h3>Ediciones CETSUR</h3>
+      <p class="role">Editor general y coordinador editorial · 2011–2017</p>
+      <p>Microeditorial nacida al alero de la ONG CETSUR, dedicada a publicar investigación sobre biodiversidad, soberanía alimentaria y patrimonio cultural de comunidades campesinas e indígenas del sur de Chile.</p>
+      <p>Durante mi gestión el sello adjudicó once fondos concursables del CNCA, obtuvo la membresía en la Asociación Chilena de Editoriales Independientes, participó en la Feria Internacional del Libro de Santiago con stand propio y en el colectivo de la Asociación de Editores de Chile, fue incluido en la Cartografía de Editoriales Regionales Independientes de Fundación La Fuente, y obtuvo el reconocimiento como institución colaboradora del CNCA. Su trabajo fue reseñado en la Revista de Gestión Cultural de la Universidad de Chile y en el sitio de CRESPIAL.</p>
+    </div>
+  </div>
+</section>
+
+<!-- B -->
+<section id="audiovisual">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-key">B</span>
+      <h2>Obra audiovisual</h2>
+      <span class="sec-note">TV · documental · memoria institucional</span>
+    </div>
+
+    <article class="work">
+      <div class="yr">2017–19</div>
+      <div>
+        <h3>Mogelenmü Ko Egü / Conviviendo con el agua</h3>
+        <p class="role">Productor general y ejecutivo · Investigador</p>
+        <p class="credit">Humo de Temu · II Fondo de Televisión Comunitaria, CNTV 2016 · Emitida por UFROVISIÓN</p>
+        <p class="desc">Serie documental bilingüe de ocho capítulos sobre los sentidos atribuidos al agua por comunidades mapuche de distintos territorios, y el lugar que este elemento ocupa en su cosmovisión.</p>
+        <p class="result">Proyecto premiado en la ceremonia del Fondo Comunitario del CNTV, Santiago, diciembre de 2016<br>Lanzamiento en Sala Selva Saavedra, Universidad de La Frontera</p>
+        <div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/oa5rhWlIHek" title="Mogelenmü Ko Egü / Conviviendo con el agua" allowfullscreen></iframe></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2007–09</div>
+      <div>
+        <h3>Sonidos de la lluvia: bandas del sur de Chile</h3>
+        <p class="role">Codirector y productor general</p>
+        <p class="credit">Fondo de Fomento de la Música Nacional, CNCA · Emitida por Canal ARTV y TVU Concepción</p>
+        <p class="desc">Serie de televisión de cuatro capítulos sobre la escena musical independiente del sur de Chile, con entrevistas y tocatas en vivo. Registró a bandas de Temuco, Concepción, Los Ángeles, Valdivia, Puerto Montt y Chiloé, entre ellas La Mano Ajena, Sudmundi, Bordemar, La Desoorden, Primavera de Praga y La Romería de la Santa Fortuna.</p>
+        <p class="result">Editada en DVD de dos discos</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2017</div>
+      <div>
+        <h3>Video Memoria Institucional Programa Chile Indígena</h3>
+        <p class="role">Productor</p>
+        <p class="credit">CONADI, Región de La Araucanía</p>
+        <p class="desc">Documental de 18 minutos que articula las voces de participantes de 75 mesas territoriales, directivos y funcionarios del programa.</p>
+        <div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/ACXZPJHVdX8" title="Video Memoria Programa Chile Indígena" allowfullscreen></iframe></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2019</div>
+      <div>
+        <h3>Comunicadores y medios informativos en Chile y Wallmapu</h3>
+        <p class="role">Codirector y productor</p>
+        <p class="credit">Proyecto PLU180002 · Discursos e indicadores de pluralismo para un diálogo mediático intercultural</p>
+        <div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Ip4uEkXdzLQ" title="Comunicadores y medios informativos en Chile y Wallmapu" allowfullscreen></iframe></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2015</div>
+      <div>
+        <h3>Historia del barrio Pulmahue</h3>
+        <p class="role">Investigador, productor y codirector</p>
+        <p class="credit">Programa Quiero mi Barrio, MINVU – Municipalidad de Padre Las Casas</p>
+        <p><a class="watch" href="https://www.youtube.com/watch?v=zSwcZ46tZ-I" target="_blank" rel="noopener">Ver documental ↗</a></p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2014</div>
+      <div>
+        <h3>Historia del barrio Amanecer</h3>
+        <p class="role">Investigador, productor y codirector</p>
+        <p class="credit">Programa Quiero mi Barrio, MINVU – Municipalidad de Temuco</p>
+        <p><a class="watch" href="https://www.youtube.com/watch?v=Os-BglWyBHU" target="_blank" rel="noopener">Ver documental ↗</a></p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2014</div>
+      <div>
+        <h3>Historia de los barrios Ribera del Cautín y Temuco</h3>
+        <p class="role">Codirector · Productor y codirector</p>
+        <p class="credit">Programa Quiero mi Barrio, MINVU – Municipalidad de Temuco</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2020</div>
+      <div>
+        <h3>Modelo de Gestión de Calidad de la Educación Parvularia</h3>
+        <p class="role">Productor audiovisual</p>
+        <p class="credit">Instituto de Informática Educativa, Universidad de La Frontera, para JUNJI</p>
+        <p class="desc">Video-memoria del proceso de implementación del modelo, con registro en unidades educativas de Arica, Santiago, Temuco y Coyhaique.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2005–07</div>
+      <div>
+        <h3>Recomiendo Chile</h3>
+        <p class="role">Investigador y productor en terreno</p>
+        <p class="credit">Primera temporada, cuatro capítulos · Consejo Nacional de Televisión · Emitida por Canal 13, espacio Bicentenario, 2008</p>
+      </div>
+    </article>
+
+    <div class="panel">
+      <h3>Humo de Temu</h3>
+      <p class="role">Productor ejecutivo · 2017–2019</p>
+      <p>Proyecto «Hacia la consolidación de un sello discográfico en La Araucanía», financiado por el Fondo Nacional de Fomento de la Música. Primer sello discográfico regional dedicado a artistas de La Araucanía, levantado desde su formulación hasta su instalación operativa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- C -->
+<section id="digital">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-key">C</span>
+      <h2>Comunicación digital y divulgación</h2>
+      <span class="sec-note">estrategia · contenidos · métricas</span>
+    </div>
+
+    <article class="work">
+      <div class="yr">2022–24</div>
+      <div>
+        <h3>Estrategia comunicacional del Núcleo de Estudios Interculturales</h3>
+        <p class="role">Encargado de Comunicación y Divulgación Científica</p>
+        <p class="credit">Universidad Católica de Temuco</p>
+        <p class="desc">Diseño e implementación de la estrategia digital del Núcleo, con producción de más de 80 publicaciones de divulgación científica en contextos interculturales y un sistema de monitoreo permanente con Google Analytics y META Analytics.</p>
+        <p class="result">+50% de seguidores · +40% de alcance orgánico en 18 meses</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2023</div>
+      <div>
+        <h3>Estrategia de comunicación digital — Magíster en Estudios Interculturales</h3>
+        <p class="role">Asesor</p>
+        <p class="credit">Universidad Católica de Temuco</p>
+        <p class="desc">Plan de difusión en tres etapas: diagnóstico con levantamiento de línea base y análisis de audiencias; producción de contenidos audiovisuales, incluidos dos reels con entrevistas al director y a un graduado del programa; y evaluación de impacto con informe de recomendaciones estratégicas.</p>
+        <p class="result">16.979 visualizaciones únicas en Facebook · 12.358 en Instagram · +35% de seguidores</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2023</div>
+      <div>
+        <h3>Estrategia de comunicación digital — Magíster en Estudio del Lenguaje y la Comunicación</h3>
+        <p class="role">Asesor</p>
+        <p class="credit">Universidad Católica de Temuco</p>
+        <p class="desc">Misma metodología en tres etapas, con producción audiovisual y campaña segmentada en plataforma META orientada a captación de audiencias objetivo.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- D -->
+<section id="curatorias">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-key">D</span>
+      <h2>Curatorías, difusión y presencia pública</h2>
+    </div>
+
+    <article class="work">
+      <div class="yr">2015</div>
+      <div>
+        <h3>Lanzamiento simultáneo en el Museo Chileno de Arte Precolombino</h3>
+        <p class="credit">Santiago, septiembre de 2015</p>
+        <p class="desc">Presentación de <em>Patrimonio culinario y alimentario mapuche</em> y <em>Memorias del merken y la alimentación Nagche</em>, con apoyo de la Unidad de Patrimonio del CNCA y Slow Food Chile. Participaron el Ministro Presidente del CNCA, Ernesto Ottone, junto a especialistas, periodistas, críticos gastronómicos y cocineros.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2016 · 2022</div>
+      <div>
+        <h3>Feria Internacional del Libro de Santiago</h3>
+        <p class="desc">Gestión de la participación de Ediciones CETSUR en el stand colectivo de la Asociación de Editores de Chile y con stand propio (2016). En 2022, expositor invitado por la Cámara Chilena del Libro y la Red de Editoriales Universitarias Regionales con la presentación de <em>Suralidad Editorial</em>.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2018</div>
+      <div>
+        <h3>Seminario «Industria cultural en el sur de Chile»</h3>
+        <p class="role">Productor</p>
+        <p class="credit">Universidad Católica de Temuco, con apoyo del Ministerio de las Culturas · abril 2018</p>
+        <p class="desc">Análisis y experiencias del campo editorial independiente y universitario.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2018</div>
+      <div>
+        <h3>VI Encuentro de Mediadores de Lectura de Los Ríos</h3>
+        <p class="role">Expositor, mesa de expertos «La cadena del libro»</p>
+        <p class="credit">Valdivia, junio de 2018</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2016</div>
+      <div>
+        <h3>I Congreso Multidisciplinar de Patrimonio Alimentario</h3>
+        <p class="role">Expositor</p>
+        <p class="credit">CNCA · Centro Cultural Gabriela Mistral, Santiago, septiembre de 2016</p>
+        <p class="desc">Panel «El patrimonio alimentario desde perspectivas disciplinares».</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2011</div>
+      <div>
+        <h3>Exposición fotográfica itinerante «Curadoras de semillas»</h3>
+        <p class="role">Curatoría y producción</p>
+        <p class="credit">FONDART Regional, línea Patrimonio Cultural Inmaterial</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2006</div>
+      <div>
+        <h3>Primera Muestra Documental: documentalistas, ciudadanía y movimientos sociales en Chile</h3>
+        <p class="role">Organización</p>
+        <p class="credit">Universidad Católica de Temuco · con Observatorio de Comunicación, Oxígeno Comunicaciones y Red Travesía · Apoyo de Fundación AVINA</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2006</div>
+      <div>
+        <h3>Concierto Mauricio Redolés en Temuco</h3>
+        <p class="role">Producción</p>
+        <p class="credit">Aula Magna, Universidad Católica de Temuco · noviembre de 2006</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- E -->
+<section id="investigacion">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-key">E</span>
+      <h2>Investigación y producción académica</h2>
+    </div>
+
+    <div class="cols">
+      <div class="yr"></div>
+      <div>
+        <p class="sub">Proyectos de investigación</p>
+        <ul class="plain">
+          <li><span class="t">Suralidad Editorial: voces, identidades y territorios</span><span class="s">Coinvestigador · Fondo del Libro 2021 · Universidad Católica de Temuco · 2021–2024</span></li>
+          <li><span class="t">Libros de la lluvia: editoriales independientes y universitarias del sur de Chile</span><span class="s">Coinvestigador · Fondo del Libro, línea Investigación 2016 · UCT · 2017–2018</span></li>
+          <li><span class="t">Patrimonio culinario y alimentario mapuche</span><span class="s">Coinvestigador · Fondo del Libro 2015</span></li>
+          <li><span class="t">Historia del barrio Pulmahue, 2001–2015</span><span class="s">Coinvestigador · Programa Quiero mi Barrio · 2015</span></li>
+          <li><span class="t">Curadoras de Semillas: patrimonio de los pueblos al servicio de la humanidad</span><span class="s">Coordinador y coinvestigador · FONDART, línea Patrimonio Cultural Intangible · 2013</span></li>
+        </ul>
+
+        <p class="sub">Apoyo técnico en proyectos FONDECYT</p>
+        <ul class="plain">
+          <li><span class="t">FONDECYT Iniciación N°11140180</span><span class="s">Apropiación tecnológica, discurso y decolonialidad: la producción informativa digital mapuche en el marco del conflicto Estado-nación y Pueblo Mapuche · Dr. Claudio Maldonado Rivera, UCT · 2015–2016</span></li>
+          <li><span class="t">FONDECYT Iniciación N°11140804</span><span class="s">Educación y racismo cultural: evidencias y discursividades en los agentes que implementan el PEIB · Dr. Patricio Lepe-Carrión, Universidad de Chile · 2015–2016</span></li>
+        </ul>
+
+        <p class="sub">Capítulos de libro</p>
+        <ul class="plain">
+          <li>Peralta, C. y Wittig, F. (2024). <span class="t">Wixage Anai: apropiación tecno-digital y reivindicación lingüística en una experiencia radial mapuche</span><span class="s">En <em>Indigenizando los medios de comunicación</em>. Ediciones UNAM, México D.F.</span></li>
+          <li>Peralta, C. (2024). <span class="t">Editar desde los márgenes</span><span class="s">En <em>Suralidad Editorial</em>. Ediciones UCT.</span></li>
+          <li>Molinet, S. y Peralta, C. (2020). <span class="t">Derechos Humanos y Pueblo Mapuche</span><span class="s">En <em>La Resistencia Mapuche y el Estallido Social en Chile</em>. Universidad Alberto Hurtado, pp. 69–91.</span></li>
+          <li>Peralta, C. (2018). <span class="t">El arte de hacer libros en/desde la suralidad</span><span class="s">En <em>Libros de la Lluvia</em>. Ediciones UCT.</span></li>
+          <li>Peralta, C. (2017). <span class="t">Patrimonio alimentario en Chile: amenazas y desafíos</span><span class="s">En <em>Cocinas, alimentos y símbolos</em>. CNCA, pp. 74–79.</span></li>
+        </ul>
+
+        <p class="sub">Artículos</p>
+        <ul class="plain">
+          <li>Molinet, S. y Peralta, C. <span class="t">Derechos Humanos y Pueblo Mapuche</span><span class="s">Anuario del Conflicto Social · DOI: 10.1344/acs2020.11.6</span></li>
+          <li>Maldonado, C., Peralta, C. y Vieira, E. (2019). <span class="t">Comunicadores del Wallmapu: identidad, tecnologías y comunicación en contextos de conflicto intercultural</span><span class="s">Comunicación y Sociedad · DOI: 10.32870/cys.v2019i0.7209</span></li>
+        </ul>
+
+        <p class="sub">Ponencias en congresos internacionales</p>
+        <ul class="plain">
+          <li><span class="t">XVII Congreso ALAIC</span><span class="s">Universidade Estadual Paulista, São Paulo, Brasil · 2024</span></li>
+          <li><span class="t">XIII Congreso Internacional ULEPICC</span><span class="s">Universidad Diego Portales · 2023</span></li>
+          <li><span class="t">XVI Congreso ALAIC</span><span class="s">Buenos Aires, Argentina · 2022</span></li>
+          <li><span class="t">IV Congreso Latinoamericano de Antropología</span><span class="s">ALA · 2020</span></li>
+          <li><span class="t">XI Congreso Internacional Chileno de Semiótica</span><span class="s">ICEI, Universidad de Chile · 2019</span></li>
+          <li><span class="t">II Congreso Internacional Diálogo Abya-Yala</span><span class="s">Universidad del Magdalena, Colombia · 2018</span></li>
+          <li><span class="t">IV Congreso INCOM-Chile</span><span class="s">Universidad del Desarrollo · 2017</span></li>
+          <li><span class="t">IX Congreso Nacional de Antropología</span><span class="s">Castro, Chiloé · 2017</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- F -->
+<section id="gestion">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-key">F</span>
+      <h2>Gestión pública y territorial</h2>
+    </div>
+
+    <article class="work">
+      <div class="yr">2025–26</div>
+      <div>
+        <h3>Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación</h3>
+        <p class="credit">Región de La Araucanía</p>
+        <p class="desc">Conducción del despliegue regional de políticas CTCI, articulando más de quince instituciones del ecosistema y alianzas con siete universidades. Representación ministerial en siete mesas de gobernanza regional. Subrogancia simultánea de la SEREMI de Medio Ambiente y Energía.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2007 · 2010</div>
+      <div>
+        <h3>Programa Orígenes — CONADI / Banco Interamericano de Desarrollo</h3>
+        <p class="role">Coordinador de proyecto e investigador de impacto educativo · Consultor</p>
+        <p class="desc">Programa de alfabetización digital y audiovisual en escuelas rurales de Cautín (2007), con línea base y evaluación de impacto. Asistencia técnica para la integración de ocho Planes de Desarrollo Integral en la planificación comunal de Nueva Imperial (2010).</p>
+        <p class="result">67 escuelas rurales · +135 profesionales de la educación capacitados<br>62 comunidades · +200 dirigentes · 8 Lof Mapu</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2006–07</div>
+      <div>
+        <h3>FAO — Convenio PNUD–FAO–CONADI</h3>
+        <p class="role">Consultor</p>
+        <p class="desc">Diseño participativo e implementación de tres proyectos de etnoturismo financiados por el Programa de Pequeños Subsidios PPS/GEF-PNUD.</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2020</div>
+      <div>
+        <h3>Instituto Nacional de Derechos Humanos</h3>
+        <p class="role">Profesional analista</p>
+        <p class="credit">Sede Regional La Araucanía</p>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="yr">2017–19</div>
+      <div>
+        <h3>Corporación CHASQUI</h3>
+        <p class="role">Gestor de redes y vinculación con el medio</p>
+        <p class="credit">Programa de Prevención Focalizada en Familia</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<footer id="contacto">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <div class="fgrid">
+      <p>Luis Cristián Peralta Celis<br>Temuco, La Araucanía, Chile</p>
+      <p><a href="mailto:cperaltacelis@gmail.com">cperaltacelis@gmail.com</a><br>+56 9 9803 1886</p>
+      <p><a href="https://linkedin.com/in/lcperaltacelis" target="_blank" rel="noopener">LinkedIn</a><br><a href="https://unap.academia.edu/LCPeraltaCelis" target="_blank" rel="noopener">Academia.edu</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var r=document.getElementById('rain');
+  if(!r)return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){var n=26}else{var n=54}
+  var f=document.createDocumentFragment();
+  for(var i=0;i<n;i++){
+    var s=document.createElement('span');
+    s.style.left=(Math.random()*100).toFixed(2)+'%';
+    s.style.animationDuration=(2.6+Math.random()*3.4).toFixed(2)+'s';
+    s.style.animationDelay=(-Math.random()*6).toFixed(2)+'s';
+    s.style.opacity=(0.25+Math.random()*0.6).toFixed(2);
+    f.appendChild(s);
+  }
+  r.appendChild(f);
+})();
+</script>
+</body>
+</html>
